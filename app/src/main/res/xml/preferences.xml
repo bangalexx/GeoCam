@@ -1,0 +1,140 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <PreferenceCategory android:title="Data yang tampil di foto">
+        <SwitchPreferenceCompat
+            android:defaultValue="true"
+            android:key="tampil_nomor"
+            android:title="Nomor urut" />
+        <SwitchPreferenceCompat
+            android:defaultValue="true"
+            android:key="tampil_catatan"
+            android:title="Catatan" />
+        <EditTextPreference
+            android:defaultValue=""
+            android:key="catatan_teks"
+            android:title="Isi catatan"
+            app:useSimpleSummaryProvider="true" />
+        <SwitchPreferenceCompat
+            android:defaultValue="true"
+            android:key="tampil_alamat"
+            android:title="Alamat / nama jalan" />
+        <SwitchPreferenceCompat
+            android:defaultValue="true"
+            android:key="tampil_koordinat"
+            android:title="Koordinat" />
+        <SwitchPreferenceCompat
+            android:defaultValue="true"
+            android:key="tampil_akurasi"
+            android:summary="Contoh: (±8 m) di samping koordinat"
+            android:title="Akurasi GPS" />
+        <SwitchPreferenceCompat
+            android:defaultValue="true"
+            android:key="tampil_ketinggian"
+            android:title="Ketinggian" />
+        <SwitchPreferenceCompat
+            android:defaultValue="true"
+            android:key="tampil_arah"
+            android:title="Arah kompas" />
+        <SwitchPreferenceCompat
+            android:defaultValue="true"
+            android:key="tampil_cuaca"
+            android:title="Cuaca" />
+        <SwitchPreferenceCompat
+            android:defaultValue="true"
+            android:key="tampil_waktu"
+            android:title="Tanggal dan jam" />
+        <SwitchPreferenceCompat
+            android:defaultValue="true"
+            android:key="tampil_peta"
+            android:title="Peta" />
+    </PreferenceCategory>
+
+    <PreferenceCategory android:title="Tampilan panel">
+        <ListPreference
+            android:defaultValue="bawah"
+            android:key="posisi_panel"
+            android:title="Posisi panel"
+            app:useSimpleSummaryProvider="true" />
+        <ListPreference
+            android:defaultValue="putih"
+            android:key="warna_teks"
+            android:title="Warna teks"
+            app:useSimpleSummaryProvider="true" />
+        <SeekBarPreference
+            android:defaultValue="35"
+            android:key="ukuran_teks"
+            android:max="60"
+            android:summary="Kecil 20 - 60 besar"
+            android:title="Ukuran teks"
+            app:min="20"
+            app:showSeekBarValue="true" />
+        <SeekBarPreference
+            android:defaultValue="45"
+            android:key="transparansi"
+            android:max="90"
+            android:summary="0 = pekat, 90 = sangat tembus pandang"
+            android:title="Transparansi panel (%)"
+            app:min="0"
+            app:showSeekBarValue="true" />
+        <SeekBarPreference
+            android:defaultValue="17"
+            android:key="zoom_peta"
+            android:max="18"
+            android:summary="14 = area luas, 17 = satu blok, 18 = sangat detail"
+            android:title="Zoom peta"
+            app:min="14"
+            app:showSeekBarValue="true" />
+    </PreferenceCategory>
+
+    <PreferenceCategory android:title="Anti buram dan kualitas">
+        <SwitchPreferenceCompat
+            android:defaultValue="true"
+            android:key="tunggu_stabil"
+            android:summary="Foto baru diambil saat HP berhenti bergoyang (maksimal 1,5 detik)"
+            android:title="Tunggu HP stabil sebelum memotret" />
+        <SwitchPreferenceCompat
+            android:defaultValue="true"
+            android:key="kualitas_maks"
+            android:summary="Lebih tajam dan minim noise, tapi pengambilan sedikit lebih lambat"
+            android:title="Kualitas foto maksimal" />
+        <SwitchPreferenceCompat
+            android:defaultValue="true"
+            android:key="stabil_video"
+            android:summary="Mengurangi goyangan saat merekam (gambar sedikit terpotong). Matikan jika video bermasalah."
+            android:title="Stabilisasi video" />
+    </PreferenceCategory>
+
+    <PreferenceCategory android:title="Lokasi">
+        <SwitchPreferenceCompat
+            android:defaultValue="true"
+            android:key="deteksi_palsu"
+            android:summary="Foto dan video diblokir jika terdeteksi aplikasi pemalsu GPS"
+            android:title="Deteksi lokasi palsu" />
+    </PreferenceCategory>
+
+    <PreferenceCategory android:title="Nomor urut">
+        <EditTextPreference
+            android:defaultValue="Titik"
+            android:key="nomor_awalan"
+            android:title="Awalan nomor"
+            app:useSimpleSummaryProvider="true" />
+        <Preference
+            android:key="reset_nomor"
+            android:title="Atur ulang nomor ke 001" />
+    </PreferenceCategory>
+
+    <PreferenceCategory android:title="Logo">
+        <SwitchPreferenceCompat
+            android:defaultValue="true"
+            android:key="tampil_logo"
+            android:title="Tampilkan logo di foto" />
+        <Preference
+            android:key="pilih_logo"
+            android:title="Pilih logo dari galeri" />
+        <Preference
+            android:key="hapus_logo"
+            android:title="Hapus logo" />
+    </PreferenceCategory>
+</PreferenceScreen>
